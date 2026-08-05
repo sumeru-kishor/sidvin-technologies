@@ -82,7 +82,9 @@ export function Footer() {
             <div className="footer-contact-info">
               <p className="contact-item">
                 <span className="contact-icon">📞</span>
-                <span className="contact-text">+91 98765 43210</span>
+                <a href="https://wa.me/919019346834" target="_blank" rel="noopener noreferrer" className="contact-text footer-contact-link">
+                  +91 90193 46834
+                </a>
               </p>
               <p className="contact-item">
                 <span className="contact-icon">✉️</span>
@@ -90,7 +92,11 @@ export function Footer() {
               </p>
               <p className="contact-item">
                 <span className="contact-icon">📍</span>
-                <span className="contact-text">Suite 402, 4th Floor, Industrial Tech Park, Electronic City Phase 1, Bangalore, Karnataka - 560100</span>
+                <span className="contact-text">31 sapthagirinilaya D group layout Srigandhakaval Bangalore 560091</span>
+              </p>
+              <p className="contact-item">
+                <span className="contact-icon">📄</span>
+                <span className="contact-text">GSTIN: 29AJWPR8589G3ZT</span>
               </p>
             </div>
           </div>

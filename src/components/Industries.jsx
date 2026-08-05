@@ -8,29 +8,24 @@ const industriesData = [
     description: 'Robotic assembly, error-proofing, torque control tools, and test benches.'
   },
   {
-    title: 'Food & Beverage',
-    img: 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80',
-    description: 'IP69K washdown sensors, IO-Link connectivity, and automated sorting networks.'
+    title: 'Electronic Components Dealings',
+    img: 'https://images.unsplash.com/photo-1517059224940-d4af9eec41b7?auto=format&fit=crop&w=400&q=80',
+    description: 'Distribution of active, passive, and electromechanical components including semiconductors, sensors, and connectors.'
   },
   {
-    title: 'Pharmaceuticals',
-    img: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=400&q=80',
-    description: 'AI vision inspection, cleanroom components, barcode tracking, and safety doors.'
+    title: 'Conveyor Sensors',
+    img: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=400&q=80',
+    description: 'Advanced photoelectric, inductive proximity, and laser distance sensors designed for automated material handling and conveyor networks.'
   },
   {
-    title: 'Tyre Manufacturing',
-    img: 'https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=400&q=80',
-    description: 'Heavy duty proximity sensors, encoders, and safety laser scanners.'
+    title: 'Water Level Controller',
+    img: 'https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&w=400&q=80',
+    description: 'High-precision level controllers, float switches, and automated liquid management systems for industrial water treatment and processing.'
   },
   {
     title: 'Solar & Energy',
     img: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=400&q=80',
     description: 'Planetary gearboxes, tracking controllers, and outdoor-rated converters.'
-  },
-  {
-    title: 'Oil & Gas / Chemical',
-    img: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=400&q=80',
-    description: 'Intrinsically safe barriers, ex-proof sensors, and flow/pressure transmitters.'
   }
 ];
 

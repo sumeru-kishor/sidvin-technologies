@@ -91,13 +91,13 @@ export function Contact() {
             <div className="info-items">
               <div className="info-item">
                 <div className="info-icon bg-gradient-blue">
-                  <svg width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12.012 2c-5.506 0-9.988 4.482-9.988 9.988 0 1.758.459 3.412 1.259 4.867l-1.283 4.697 4.81-1.262c1.4.764 2.99 1.186 4.702 1.186 5.506 0 9.988-4.482 9.988-9.988s-4.482-9.988-9.988-9.988zm4.996 14.184c-.217.611-1.258 1.196-1.737 1.256-.479.06-1.12.12-3.109-.705-2.544-1.056-4.148-3.666-4.275-3.837-.127-.171-1.03-1.371-1.03-2.617 0-1.246.654-1.859.887-2.106.233-.247.509-.308.68-.308.17 0 .341.001.489.008.157.007.369-.06.577.444.217.525.742 1.81.808 1.942.066.133.11.288.022.464-.088.176-.133.288-.266.444-.133.156-.279.348-.398.468-.133.133-.271.278-.116.544.156.265.69 1.135 1.48 1.839.816.726 1.503.951 1.768 1.084.266.133.42-.11.575-.288.156-.177.663-.773.84-1.038.177-.265.353-.221.597-.132.243.088 1.547.73 1.812.863.265.133.442.199.509.309.066.11.066.635-.151 1.246z" />
                   </svg>
                 </div>
                 <div>
-                  <h4 className="info-label">Phone Number</h4>
-                  <a href="tel:+919876543210" className="info-value">+91 98765 43210</a>
+                  <h4 className="info-label">WhatsApp & Phone</h4>
+                  <a href="https://wa.me/919019346834" target="_blank" rel="noopener noreferrer" className="info-value">+91 90193 46834</a>
                 </div>
               </div>
 
@@ -123,8 +123,20 @@ export function Contact() {
                 <div>
                   <h4 className="info-label">Office Address</h4>
                   <p className="info-value">
-                    Sidvin Technologies, Suite 402, 4th Floor, Industrial Tech Park, Electronic City Phase 1, Bangalore, Karnataka - 560100
+                    31 sapthagirinilaya D group layout Srigandhakaval Bangalore 560091
                   </p>
+                </div>
+              </div>
+
+              <div className="info-item">
+                <div className="info-icon bg-gradient-blue">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 className="info-label">GST Number</h4>
+                  <p className="info-value">29AJWPR8589G3ZT</p>
                 </div>
               </div>
             </div>
@@ -133,7 +145,7 @@ export function Contact() {
             <div className="map-mockup-wrapper">
               <div className="map-mockup">
                 <span className="map-pin">📍</span>
-                <span className="map-text">Interactive Map (Electronic City, Bangalore)</span>
+                <span className="map-text">Interactive Map (Srigandhakaval, Bangalore)</span>
               </div>
             </div>
           </div>
