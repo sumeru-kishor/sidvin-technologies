@@ -109,7 +109,7 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="info-label">Email Address</h4>
-                  <a href="mailto:suhas@sidvintech.in" className="info-value">suhas@sidvintech.in</a>
+                  <a href="mailto:info@sidvintech.in" className="info-value">info@sidvintech.in</a>
                 </div>
               </div>
 

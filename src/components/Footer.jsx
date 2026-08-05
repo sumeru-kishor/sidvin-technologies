@@ -88,8 +88,8 @@ export function Footer() {
               </p>
               <p className="contact-item">
                 <span className="contact-icon">✉️</span>
-                <a href="mailto:suhas@sidvintech.in" className="contact-text footer-contact-link">
-                  suhas@sidvintech.in
+                <a href="mailto:info@sidvintech.in" className="contact-text footer-contact-link">
+                  info@sidvintech.in
                 </a>
               </p>
               <p className="contact-item">

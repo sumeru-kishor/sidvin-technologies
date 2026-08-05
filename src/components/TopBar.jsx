@@ -6,11 +6,11 @@ export function TopBar() {
     <div className="topbar">
       <div className="container topbar-container">
         <div className="topbar-left">
-          <a href="mailto:suhas@sidvintech.in" className="topbar-link">
+          <a href="mailto:info@sidvintech.in" className="topbar-link">
             <svg className="topbar-icon" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
             </svg>
-            suhas@sidvintech.in
+            info@sidvintech.in
           </a>
           <a href="https://wa.me/919019346834" target="_blank" rel="noopener noreferrer" className="topbar-link">
             <svg className="topbar-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
